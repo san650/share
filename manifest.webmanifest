@@ -1,0 +1,20 @@
+{
+  "name": "share",
+  "short_name": "share",
+  "description": "Share a snippet of text via QR code. Experiments with Brotli and Protobuf compression.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F1B33",
+  "theme_color": "#0F1B33",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
